@@ -1,0 +1,31 @@
+species_name,location,latitude,longitude,population,threat_level,habitat_type,observed_date
+African Elephant,Kenya,0.0236,-37.9062,15000,Vulnerable,Savanna,2024-01-15
+Mountain Gorilla,Rwanda,-1.4697,29.5264,1063,Critically Endangered,Mountain Forest,2024-01-20
+Giant Panda,China,30.5928,103.9301,1864,Vulnerable,Bamboo Forest,2024-02-01
+Bengal Tiger,India,22.3511,78.6677,2967,Endangered,Tropical Forest,2024-02-10
+Snow Leopard,Nepal,28.3949,84.1240,4000,Vulnerable,Alpine,2024-02-15
+Blue Whale,Pacific Ocean,34.0522,-118.2437,25000,Endangered,Ocean,2024-03-01
+Orangutan,Indonesia,-0.7893,113.9213,104700,Critically Endangered,Rainforest,2024-03-10
+Polar Bear,Arctic,71.2906,-156.7886,26000,Vulnerable,Arctic,2024-03-15
+Asian Elephant,Thailand,15.8700,100.9925,40000,Endangered,Tropical Forest,2024-04-01
+Amur Leopard,Russia,45.0488,133.9333,84,Critically Endangered,Temperate Forest,2024-04-05
+Vaquita,Mexico,31.0461,-114.4312,10,Critically Endangered,Ocean,2024-04-10
+Black Rhino,Tanzania,-6.3690,34.8888,5630,Critically Endangered,Savanna,2024-04-15
+Sumatran Tiger,Indonesia,-0.9471,100.4172,400,Critically Endangered,Rainforest,2024-05-01
+Hawksbill Turtle,Philippines,12.8797,121.7740,8000,Critically Endangered,Ocean,2024-05-10
+Javan Rhino,Indonesia,-6.7441,105.4394,74,Critically Endangered,Tropical Forest,2024-05-15
+Cross River Gorilla,Cameroon,6.4238,9.3215,300,Critically Endangered,Mountain Forest,2024-05-20
+Saola,Vietnam,15.8801,107.7340,750,Critically Endangered,Mountain Forest,2024-06-01
+Sumatran Elephant,Indonesia,2.3200,99.1068,2400,Critically Endangered,Rainforest,2024-06-10
+Philippine Eagle,Philippines,8.4542,124.6319,400,Critically Endangered,Rainforest,2024-06-15
+Yangtze Finless Porpoise,China,29.8683,121.5440,1012,Critically Endangered,River,2024-06-20
+California Condor,USA,36.7783,-119.4179,518,Critically Endangered,Mountain,2024-07-01
+Gharial,India,26.5074,80.2330,650,Critically Endangered,River,2024-07-10
+Kakapo,New Zealand,-45.0312,168.6626,252,Critically Endangered,Forest,2024-07-15
+Red Wolf,USA,35.7596,-79.0193,267,Critically Endangered,Forest,2024-07-20
+Ethiopian Wolf,Ethiopia,8.9806,38.7578,500,Endangered,Alpine,2024-08-01
+Iberian Lynx,Spain,37.9838,-4.7298,1668,Endangered,Mediterranean Forest,2024-08-10
+Sunda Pangolin,Malaysia,4.2105,101.9758,20000,Critically Endangered,Rainforest,2024-08-15
+Bornean Orangutan,Malaysia,4.5353,114.7277,54000,Critically Endangered,Rainforest,2024-08-20
+Green Turtle,Australia,-25.2744,133.7751,85000,Endangered,Ocean,2024-09-01
+Leatherback Turtle,Costa Rica,9.7489,-83.7534,34000,Vulnerable,Ocean,2024-09-10
